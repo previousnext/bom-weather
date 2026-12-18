@@ -2,6 +2,7 @@
 <ruleset name="PNX Standard">
   <file>./src</file>
   <file>./tests/src</file>
+  <config name="php_version" value="80200"/>
   <rule ref="PreviousNextDrupal" />
   <rule ref="SlevomatCodingStandard.Namespaces.FullyQualifiedGlobalFunctions" />
   <rule ref="SlevomatCodingStandard.TypeHints.DeclareStrictTypes">
